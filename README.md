@@ -19,3 +19,8 @@ Honest photos help customers see the pattern, grain, and finish of handmade piec
 ## About
 
 Damascus Dagger is based in Lahore, Pakistan. Learn more about the workshop and our current work at [https://damascusdagger.com](https://damascusdagger.com).
+
+## Website
+
+Visit our GitHub Pages site: [damascusdagger.github.io](https://damascusdagger.github.io/) — with our product list, knife guides, care notes and contact details.
+
